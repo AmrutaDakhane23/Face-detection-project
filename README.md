@@ -39,10 +39,9 @@ python face_detection_video.py
 
 4. Run webcam detection
 
+python face_detection_webcam.py
+
 -- requirements
 
 opencv-python
 numpy
-
-
-python face_detection_webcam.py
